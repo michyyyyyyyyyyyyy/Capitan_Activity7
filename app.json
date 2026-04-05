@@ -1,0 +1,38 @@
+{
+  "expo": {
+    "name": "Capitan Activity 6",
+    "slug": "capitan-activity6",
+    "scheme": "capitan-activity6",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "light",
+    "platforms": ["ios", "android"],
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.capitan.activity6"
+    },
+    "android": {
+      "package": "com.capitan.activity6",
+      "adaptiveIcon": {
+        "backgroundColor": "#ffffff"
+      },
+      "permissions": [
+        "READ_MEDIA_IMAGES",
+        "READ_EXTERNAL_STORAGE"
+      ]
+    },
+    "plugins": [
+      [
+        "expo-image-picker",
+        {
+          "photosPermission": "Allow this app to access your photos to set your profile picture.",
+          "cameraPermission": "Allow this app to use your camera to take your profile picture."
+        }
+      ]
+    ],
+    "extra": {
+      "googleWebClientId": "807315797238-vubp7uhqgv1tmogss8keeis7r5it06rb.apps.googleusercontent.com"
+    }
+  }
+}
+
